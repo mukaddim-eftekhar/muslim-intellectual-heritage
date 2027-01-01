@@ -55,7 +55,7 @@ a{color:inherit}
 /* হোমের মাথা ও পেজের শিরোনাম */
 .masthead{text-align:center;padding:22px 0 2px}
 .masthead h1{font-family:Georgia,'Noto Serif Bengali',serif;font-weight:600;letter-spacing:1px;
-  font-size:clamp(26px,6vw,44px);line-height:1.25;margin:16px 0 4px}
+  font-size:clamp(12px,3.05vw,28px);line-height:1.25;margin:16px 0 4px}
 .bn-name{color:var(--muted);margin:0;font-size:17px}
 .page-head{padding:28px 0 4px}
 .page-head h1{font-family:'Noto Serif Bengali',Georgia,serif;font-size:clamp(30px,6vw,42px);margin:4px 0 6px}
