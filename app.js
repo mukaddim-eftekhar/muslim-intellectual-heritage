@@ -450,6 +450,10 @@ if (articleBox) {
       ${item.summary ? `<p class="article-summary">${linkify(item.summary)}</p>` : ""}
       </div>
       ${body.map((p) => `<p>${linkify(p)}</p>`).join("")}
+      <div class="article-links share-links">
+        <a href="https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(location.href)}" target="_blank" rel="noopener">Facebook-এ শেয়ার করুন</a>
+        <a href="https://wa.me/?text=${encodeURIComponent(item.title + " " + location.href)}" target="_blank" rel="noopener">WhatsApp-এ পাঠান</a>
+      </div>
       <div class="article-links">
         ${item.facebook ? `<a href="${esc(item.facebook)}" target="_blank" rel="noopener">এই লেখাটি Facebook পেজে পড়ুন</a>` : ""}
         ${item.youtube ? `<a href="${esc(item.youtube)}" target="_blank" rel="noopener">YouTube-এ ভিডিও দেখুন</a>` : ""}
