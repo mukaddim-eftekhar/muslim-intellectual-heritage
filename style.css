@@ -235,7 +235,7 @@ footer{background:var(--brown);color:#e8d9ae;text-align:center;padding:24px 16px
   background-color:var(--brown);
   background-image:
     linear-gradient(rgba(43,29,8,.88),rgba(43,29,8,.82)),
-    url("images/qasr-al-ashiq.svg");
+    url("%E0%A6%95%E0%A6%B8%E0%A6%B0%E0%A7%81%E0%A6%B2%20%E0%A6%86%E0%A6%B6%E0%A6%BF%E0%A6%95.jpg");
   background-size:cover;
   background-position:center 38%;
 }

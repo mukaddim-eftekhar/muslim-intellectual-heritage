@@ -19,7 +19,7 @@
 //                                // হোমের "সাম্প্রতিক আপডেট"-এ নতুন লেখা এই তারিখ
 //                                // অনুযায়ী সবার উপরে আসে; প্রতিদিন ২–৩টি লেখা
 //                                // যোগ করলেও নতুনগুলো নিজে উপরে উঠবে।
-//   image: "images/amir-khusrau.svg", // কার্ডের ছবি (images ফোল্ডারে রেখে পথ লিখো);
+//   image: "%E0%A6%86%E0%A6%AE%E0%A6%BF%E0%A6%B0%20%E0%A6%96%E0%A6%B8%E0%A6%B0%E0%A7%81.jpg", // কার্ডের ছবি (images ফোল্ডারে রেখে পথ লিখো);
 //                                // ছবি না থাকলে "" রাখো, তখন MIH ব্যাজ দেখাবে।
 //                                // শুধু নিজের বা ফ্রি লাইসেন্সের ছবি, কৃতিত্বসহ।
 //   category: "মনীষী",           // প্রধান ক্যাটাগরি: মনীষী | ঘটনা | প্রবন্ধ | ভিডিও — এই চারটির একটা
@@ -77,7 +77,7 @@ const MIH_DATA = [
     "id": "mawla-ali-part1",
     "title": "মাওলা আলী (রা.) — পর্ব ১: শৈশব, লালন-পালন ও হিজরত",
     "published": "2026-12-22",
-    "image": "images/mawla-ali-part1.svg",
+    "image": "%E0%A6%AE%E0%A6%BE%E0%A6%93%E0%A6%B2%E0%A6%BE%20%E0%A6%86%E0%A6%B2%E0%A7%80%20%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%AC%20%E0%A7%A7.jpg",
     "category": "মনীষী",
     "subcategory": "সাহাবায়ে কেরাম",
     "tags": [
@@ -152,7 +152,7 @@ const MIH_DATA = [
     "id": "mawla-ali-part2",
     "title": "মাওলা আলী (রা.) — পর্ব ২: বীরত্ব, খায়বার ও কূটনীতি",
     "published": "2026-12-23",
-    "image": "images/mawla-ali-part2.svg",
+    "image": "%E0%A6%AE%E0%A6%BE%E0%A6%93%E0%A6%B2%E0%A6%BE%20%E0%A6%86%E0%A6%B2%E0%A7%80%20%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%AC%20%E0%A7%A8.jpg",
     "category": "মনীষী",
     "subcategory": "সাহাবায়ে কেরাম",
     "tags": [
@@ -238,7 +238,7 @@ const MIH_DATA = [
     "id": "mawla-ali-part3",
     "title": "মাওলা আলী (রা.) — পর্ব ৩: খিলাফত, ন্যায় ও শাহাদাত",
     "published": "2026-12-23",
-    "image": "images/mawla-ali-part3.svg",
+    "image": "%E0%A6%AE%E0%A6%BE%E0%A6%93%E0%A6%B2%E0%A6%BE%20%E0%A6%86%E0%A6%B2%E0%A7%80%20%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%AC%20%E0%A7%A9.jpg",
     "category": "মনীষী",
     "subcategory": "সাহাবায়ে কেরাম",
     "tags": [
@@ -322,7 +322,7 @@ const MIH_DATA = [
     "id": "allama-nurul-islam-hashimi",
     "title": "আধ্যাত্মিক জগতের বাতিঘর ও আশেকে রাসূল: আল্লামা কাজী মুহাম্মদ নুরুল ইসলাম হাশেমী (রহ.)",
     "published": "2026-12-27",
-    "image": "images/allama-hashimi.svg",
+    "image": "%E0%A6%B9%E0%A6%BE%E0%A6%B6%E0%A7%87%E0%A6%AE%E0%A7%80%20%28%E0%A6%B0%E0%A6%B9.jpg",
     "category": "মনীষী",
     "subcategory": "মুহাদ্দিস",
     "tags": [
@@ -376,7 +376,7 @@ const MIH_DATA = [
     "id": "mirza-ghalib",
     "title": "মুঘল যুগের শেষ কবি, উর্দু সাহিত্যের মুকুটহীন সম্রাট: মির্জা গালিব",
     "published": "2026-12-27",
-    "image": "images/mirza-ghalib.svg",
+    "image": "%E0%A6%AE%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%9C%E0%A6%BE%20%E0%A6%97%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%AC.jpg",
     "category": "মনীষী",
     "subcategory": "কবি ও সাহিত্যিক",
     "tags": [],
@@ -439,7 +439,7 @@ const MIH_DATA = [
     "id": "amir-khusrau",
     "title": "ভারতের তোতা: আমির খসরু (রহ.)",
     "published": "2026-12-28",
-    "image": "images/amir-khusrau.svg",
+    "image": "%E0%A6%86%E0%A6%AE%E0%A6%BF%E0%A6%B0%20%E0%A6%96%E0%A6%B8%E0%A6%B0%E0%A7%81.jpg",
     "category": "মনীষী",
     "subcategory": "কবি ও সাহিত্যিক",
     "tags": [
@@ -503,7 +503,7 @@ const MIH_DATA = [
     "id": "nizamuddin-auliya",
     "title": "হযরত নিজামুদ্দিন আউলিয়া (রহ.)",
     "published": "2026-12-20",
-    "image": "images/nizamuddin-auliya.svg",
+    "image": "%E0%A6%A8%E0%A6%BF%E0%A6%9C%E0%A6%BE%E0%A6%AE%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%A8%20%E0%A6%86%E0%A6%89%E0%A6%B2%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE.jpg",
     "category": "মনীষী",
     "subcategory": "সুফি সাধক",
     "tags": [],

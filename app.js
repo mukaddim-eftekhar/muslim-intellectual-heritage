@@ -421,7 +421,7 @@ if (articleBox) {
     const pageUrl = location.origin + location.pathname + "?id=" + encodeURIComponent(item.id);
     const imgUrl = item.image
       ? new URL(item.image, location.href).href
-      : new URL("images/qasr-al-ashiq.svg", location.href).href;
+      : new URL("%E0%A6%95%E0%A6%B8%E0%A6%B0%E0%A7%81%E0%A6%B2%20%E0%A6%86%E0%A6%B6%E0%A6%BF%E0%A6%95.jpg", location.href).href;
     setMeta('meta[name="description"]', item.summary || item.title);
     setMeta('meta[property="og:title"]', document.title);
     setMeta('meta[property="og:description"]', item.summary || item.title);
