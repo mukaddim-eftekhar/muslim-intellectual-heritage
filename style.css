@@ -10,7 +10,7 @@
   --line:#e3d5b8;
 }
 *{box-sizing:border-box}
-body{margin:0;background:#fff;color:var(--ink);font-family:'Hind Siliguri',system-ui,sans-serif;line-height:1.65}
+body{margin:0;background:#fff;color:var(--ink);font-family:'Noto Sans Bengali','Hind Siliguri',system-ui,sans-serif;line-height:1.65}
 body.no-scroll{overflow:hidden}
 a{color:inherit}
 .wrap{max-width:980px;margin:0 auto;padding:0 18px 40px}
