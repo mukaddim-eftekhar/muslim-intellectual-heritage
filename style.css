@@ -279,7 +279,7 @@ footer{background:var(--brown);color:#e8d9ae;text-align:center;padding:24px 16px
 
 /* হোম পেজে এক লাইনে লাইভ (অ্যানিমেটেড) নাম: সোনালি ঝিলিক, ধীর ও মার্জিত */
 .live-name{font-family:Georgia,'Noto Serif Bengali',serif;font-weight:700;letter-spacing:.5px;
-  font-size:clamp(15px,4.6vw,34px);line-height:1.2;margin:0;white-space:nowrap;color:var(--gold-dark)}
+  font-size:clamp(14px,4vw,32px);line-height:1.2;margin:0;white-space:nowrap;color:var(--gold-dark)}
 @supports ((-webkit-background-clip:text) or (background-clip:text)){
   .live-name{background:linear-gradient(100deg,#4a3005 20%,#8a6d1f 38%,#ffd968 50%,#8a6d1f 62%,#4a3005 80%);
     background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;
@@ -328,3 +328,5 @@ footer{background:var(--brown);color:#e8d9ae;text-align:center;padding:24px 16px
   padding:22px 20px 8px;margin-bottom:22px}
 .article-hero .article-dates{margin-bottom:10px}
 .article-hero .article-summary{margin-top:0}
+
+.slide a{display:block;height:100%;color:inherit;text-decoration:none}
