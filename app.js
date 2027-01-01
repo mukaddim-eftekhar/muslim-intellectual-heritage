@@ -109,7 +109,7 @@ function cardHTML(item) {
     <a class="read-more" href="article.html?id=${encodeURIComponent(item.id)}">বিস্তারিত পড়ুন ›</a>
   </article>`;
 }
-const EMPTY_MSG = "এখনো কোনো যাচাই করা লেখা যোগ করা হয়নি। লেখা ধীরে ধীরে যোগ হবে, ইনশাআল্লাহ।";
+const EMPTY_MSG = "শীঘ্রই আসছে, ইনশাআল্লাহ।";
 function renderCards(el, items, emptyMsg) {
   if (!el) return;
   el.innerHTML = items.length ? items.map(cardHTML).join("")
