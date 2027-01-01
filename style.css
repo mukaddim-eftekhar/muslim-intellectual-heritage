@@ -1,0 +1,330 @@
+/* Muslim Intellectual Heritage — মূল রং এখানে বদলানো যায়
+   --brown = গাঢ় বাদামি, --gold = সোনালি, --ivory = হালকা আইভরি */
+:root{
+  --brown:#2b1d08;
+  --gold:#c9a24b;
+  --gold-dark:#a07c2c;
+  --ivory:#f8f4e9;
+  --ink:#1a1a1a;
+  --muted:#6b5a3a;
+  --line:#e3d5b8;
+}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--ink);font-family:'Hind Siliguri',system-ui,sans-serif;line-height:1.65}
+body.no-scroll{overflow:hidden}
+a{color:inherit}
+.wrap{max-width:980px;margin:0 auto;padding:0 18px 40px}
+
+/* উপরের বার: হ্যামবার্গার + নাম/ব্যাজ + ট্যাব */
+.topbar{background:var(--brown);color:#fff;display:flex;align-items:center;gap:14px;
+  padding:10px 16px;position:sticky;top:0;z-index:30}
+.menu-btn{background:none;border:0;cursor:pointer;padding:6px;display:flex;flex-direction:column;gap:5px}
+.menu-btn span{display:block;width:24px;height:3px;background:#fff;border-radius:2px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;min-width:0}
+.brand-name{font-family:Georgia,serif;font-weight:700;letter-spacing:.5px;white-space:nowrap;
+  overflow:hidden;text-overflow:ellipsis}
+.logo-badge{background:var(--gold);color:var(--brown);font-weight:800;letter-spacing:2px;
+  border-radius:8px;padding:4px 12px;flex:none}
+.logo-badge.big{display:inline-block;font-size:22px;padding:10px 22px;border-radius:12px}
+.top-tabs{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+.top-tabs a{color:#f3e9cf;text-decoration:none;font-size:15px;font-weight:600;
+  padding:6px 10px;border-radius:8px}
+.top-tabs a:hover{background:rgba(255,255,255,.12)}
+.top-tabs a.active{background:var(--gold);color:var(--brown)}
+@media(max-width:900px){.top-tabs{display:none}}
+
+/* সাইডবার */
+.overlay{position:fixed;inset:0;background:rgba(20,14,4,.55);z-index:40}
+.sidebar{position:fixed;top:0;left:0;height:100dvh;width:min(320px,86vw);background:#fff;z-index:50;
+  transform:translateX(-105%);transition:transform .25s ease;overflow-y:auto;
+  box-shadow:4px 0 24px rgba(0,0,0,.25);display:flex;flex-direction:column}
+.sidebar.open{transform:translateX(0)}
+.sidebar-head{background:var(--brown);color:#fff;display:flex;align-items:center;gap:10px;padding:16px}
+.sidebar-head strong{display:block;font-size:15px;line-height:1.3}
+.sidebar-head small{color:#e8d9ae}
+#sidebarClose{margin-left:auto;background:none;border:0;color:#fff;font-size:20px;cursor:pointer}
+.sidebar-nav{display:flex;flex-direction:column;padding:10px}
+.sidebar-nav a{text-decoration:none;font-weight:600;color:var(--brown);
+  padding:11px 12px;border-radius:8px;border-bottom:1px solid var(--ivory)}
+.sidebar-nav a:hover{background:var(--ivory)}
+.sidebar-nav a.active{background:var(--ivory);border-left:4px solid var(--gold)}
+.sidebar-social{margin-top:auto;padding:16px;border-top:2px solid var(--gold);background:var(--ivory)}
+.sidebar-social p{margin:0 0 8px;font-weight:700;color:var(--brown)}
+.sidebar-social a{display:block;text-decoration:none;color:var(--gold-dark);font-weight:600;padding:4px 0}
+
+/* হোমের মাথা ও পেজের শিরোনাম */
+.masthead{text-align:center;padding:22px 0 2px}
+.masthead h1{font-family:Georgia,'Noto Serif Bengali',serif;font-weight:600;letter-spacing:1px;
+  font-size:clamp(26px,6vw,44px);line-height:1.25;margin:16px 0 4px}
+.bn-name{color:var(--muted);margin:0;font-size:17px}
+.page-head{padding:28px 0 4px}
+.page-head h1{font-family:'Noto Serif Bengali',Georgia,serif;font-size:clamp(30px,6vw,42px);margin:4px 0 6px}
+.page-head p{color:#444;font-size:17px;max-width:720px}
+.eyebrow{font-size:13px;font-weight:700;color:var(--gold-dark);letter-spacing:1px}
+.intro h2{font-family:'Noto Serif Bengali',Georgia,serif;font-size:clamp(28px,6vw,42px);margin:26px 0 8px}
+.intro p{font-size:18px;color:#333;max-width:720px}
+.section-title{font-family:'Noto Serif Bengali',Georgia,serif;font-size:28px;
+  border-bottom:2px solid var(--gold);padding-bottom:6px;margin-top:36px}
+
+/* সার্চ */
+.search-row{display:flex;gap:8px;max-width:640px;margin:20px auto}
+.page-head + .search-row,.breadcrumb + .search-row{margin-left:0}
+.search-row input{flex:1;min-width:0;border:1px solid #ccc;border-radius:8px;
+  padding:12px 14px;font-size:16px;font-family:inherit}
+.search-row input:focus{outline:2px solid var(--gold);border-color:var(--gold)}
+.search-row button{background:var(--brown);color:#fff;border:0;border-radius:8px;
+  padding:0 20px;font-size:16px;font-weight:700;cursor:pointer;font-family:inherit}
+
+/* ক্যাটাগরি চিপ ও ফিল্টার */
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.chips a{border:1px solid var(--gold-dark);color:var(--brown);background:var(--ivory);
+  border-radius:999px;padding:7px 16px;text-decoration:none;font-weight:600;font-size:15px}
+.chips a:hover{background:var(--gold);color:var(--brown)}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.filters button{border:1px solid var(--brown);background:#fff;color:var(--brown);
+  border-radius:999px;padding:7px 16px;font-family:inherit;font-size:15px;cursor:pointer}
+.filters button.active{background:var(--brown);color:#fff}
+
+/* আজকের ইতিহাস কার্ড */
+.today-card{border-top:4px solid var(--gold);background:var(--ivory);
+  border-radius:10px;padding:16px;margin:28px 0}
+.today-dates{font-weight:700;font-size:18px;margin-top:4px}
+.today-events{margin-top:8px;color:var(--muted)}
+.today-events a{color:var(--brown)}
+.more-link a{color:var(--gold-dark);font-weight:700;text-decoration:none}
+.note{color:var(--muted);font-size:14px}
+
+/* লেখার কার্ড */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;margin-top:16px}
+.card{border:1px solid var(--line);border-top:4px solid var(--gold);
+  border-radius:12px;padding:16px;background:#fff}
+.card .cat,.article-box .cat{font-size:13px;font-weight:700;color:var(--gold-dark)}
+.card h3{margin:4px 0 8px;font-size:20px}
+.card h3 a{text-decoration:none;color:var(--brown)}
+.card h3 a:hover{text-decoration:underline}
+.dates{background:var(--ivory);border-radius:8px;padding:8px 10px;font-size:14px}
+.card p{color:#444}
+.read-more{color:var(--gold-dark);font-weight:700;text-decoration:none}
+.empty{color:var(--muted);grid-column:1/-1;text-align:center;padding:24px}
+
+/* ক্যালেন্ডার (হিজরি ও ইংরেজি) */
+.calendar-toggle{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.calendar-toggle button{flex:1;min-width:150px;border:1px solid var(--brown);background:#fff;
+  color:var(--brown);border-radius:10px;padding:11px 16px;font-family:inherit;
+  font-size:16px;font-weight:700;cursor:pointer}
+.calendar-toggle button.active{background:var(--brown);color:#fff}
+.calendar-box{border:1px solid var(--line);border-top:4px solid var(--gold);
+  border-radius:12px;padding:16px;margin-top:20px;background:#fff}
+.calendar-head{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.calendar-head button{background:var(--ivory);border:1px solid var(--gold-dark);color:var(--brown);
+  border-radius:8px;padding:8px 14px;font-family:inherit;font-weight:700;cursor:pointer}
+.calendar-title{text-align:center}
+.calendar-title h2{font-family:'Noto Serif Bengali',Georgia,serif;margin:0;font-size:26px}
+.calendar-title p{margin:2px 0 0}
+.calendar-weekdays,.calendar-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.calendar-weekdays{margin:16px 0 6px;text-align:center;font-weight:700;color:var(--muted);font-size:14px}
+.cal-cell{position:relative;border:1px solid var(--line);border-radius:10px;background:#fff;
+  min-height:64px;padding:8px 4px;font-family:inherit;cursor:pointer;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.cal-cell.blank{border:0;background:transparent;cursor:default}
+.cal-cell.today{background:var(--brown);color:#fff;border-color:var(--brown)}
+.cal-cell.has-items{border-color:var(--gold);background:var(--ivory)}
+.cal-cell.today.has-items{background:var(--brown)}
+.cal-big-day{font-size:20px;font-weight:700;line-height:1}
+.cal-small-day{font-size:12px;color:var(--muted)}
+.cal-cell.today .cal-small-day{color:#e8d9ae}
+.cal-dot{width:9px;height:9px;border-radius:50%;background:var(--gold-dark)}
+.ghost-btn{background:#fff;border:1px solid var(--brown);color:var(--brown);border-radius:8px;
+  padding:8px 16px;font-family:inherit;font-weight:700;cursor:pointer;margin-top:10px}
+@media(max-width:560px){.cal-cell{min-height:52px}.cal-big-day{font-size:17px}}
+
+/* আর্টিকেল পেজ */
+.breadcrumb{padding-top:18px;color:var(--muted);font-weight:600}
+.breadcrumb a{color:var(--gold-dark);text-decoration:none}
+.article-box{max-width:760px}
+.article-box h1{font-family:'Noto Serif Bengali',Georgia,serif;
+  font-size:clamp(28px,6vw,40px);line-height:1.3;margin:6px 0 14px}
+.article-dates{margin-bottom:18px}
+.article-summary{font-size:18px;color:#333}
+.article-box p{font-size:17px}
+.internal-link{color:var(--gold-dark);font-weight:600;text-decoration:underline;
+  text-decoration-color:var(--gold);text-underline-offset:3px}
+.article-links{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0}
+.article-links a{background:var(--brown);color:#fff;text-decoration:none;
+  border-radius:8px;padding:10px 18px;font-weight:600}
+.sources{padding-left:22px}
+.sources a{color:var(--gold-dark);font-weight:600}
+
+/* পরিচয় ও ফলো */
+.about-box{border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:12px;
+  padding:26px 20px;margin-top:20px;background:var(--ivory);text-align:center}
+.about-box h2{font-family:'Noto Serif Bengali',Georgia,serif;font-size:28px;margin:14px 0 4px}
+.about-box .role{font-weight:700;color:var(--gold-dark);margin:0}
+.about-box p{max-width:640px;margin-left:auto;margin-right:auto}
+.follow-links{display:flex;gap:10px;flex-wrap:wrap}
+.follow-links a{background:var(--brown);color:#fff;text-decoration:none;
+  border-radius:8px;padding:10px 18px;font-weight:600}
+
+/* ফুটার ও পপআপ */
+footer{background:var(--brown);color:#e8d9ae;text-align:center;padding:24px 16px;margin-top:40px}
+.footer-name{font-family:Georgia,serif;font-weight:700;color:#fff;margin:0}
+.footer-links{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin:10px 0}
+.footer-links a{color:#e8d9ae;text-decoration:none;font-weight:600}
+.popup{position:fixed;inset:0;background:rgba(20,14,4,.55);display:flex;
+  align-items:center;justify-content:center;z-index:60;padding:18px}
+.popup[hidden]{display:none}
+.popup-box{background:#fff;border-top:5px solid var(--gold);border-radius:14px;
+  max-width:440px;width:100%;padding:22px;position:relative}
+.popup-box a{color:var(--brown)}
+#popupClose{position:absolute;top:10px;right:12px;background:none;border:0;font-size:20px;cursor:pointer}
+
+/* ---------- ইসলামি জ্যামিতিক নকশা (নিজে বানানো SVG প্যাটার্ন) ----------
+   আটকোণা তারা ও খিলানের আভাস, খুব ফিকে — লেখা স্পষ্ট পড়া যায়।
+   অন্যের ছবি ব্যবহার করা হয়নি। */
+.topbar,.sidebar-head,footer{
+  background-color:var(--brown);
+  background-image:
+    linear-gradient(rgba(43,29,8,.90),rgba(43,29,8,.90)),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23c9a24b' stroke-width='1.4'%3E%3Cpath d='M48 8 L58 28 L78 18 L68 38 L88 48 L68 58 L78 78 L58 68 L48 88 L38 68 L18 78 L28 58 L8 48 L28 38 L18 18 L38 28 Z'/%3E%3Ccircle cx='48' cy='48' r='13'/%3E%3Cpath d='M0 96 V56 Q0 32 24 32 Q48 32 48 56 V96 M48 96 V56 Q48 32 72 32 Q96 32 96 56 V96'/%3E%3C/g%3E%3C/svg%3E");
+  background-size:auto,96px 96px;
+}
+.masthead{
+  background-color:var(--ivory);
+  background-image:
+    linear-gradient(rgba(248,244,233,.94),rgba(248,244,233,.94)),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23a07c2c' stroke-width='1.4'%3E%3Cpath d='M48 8 L58 28 L78 18 L68 38 L88 48 L68 58 L78 78 L58 68 L48 88 L38 68 L18 78 L28 58 L8 48 L28 38 L18 18 L38 28 Z'/%3E%3Ccircle cx='48' cy='48' r='13'/%3E%3Cpath d='M0 96 V56 Q0 32 24 32 Q48 32 48 56 V96 M48 96 V56 Q48 32 72 32 Q96 32 96 56 V96'/%3E%3C/g%3E%3C/svg%3E");
+  background-size:auto,96px 96px;
+  border:1px solid var(--line);border-radius:16px;
+  padding-left:16px;padding-right:16px;margin-top:18px;
+}
+
+/* সাইডবারে ক্যাটাগরির তালিকা */
+.sidebar-cats{padding:6px 10px 14px;border-top:1px solid var(--line)}
+.sidebar-cats p{margin:10px 12px 6px;font-weight:700;color:var(--gold-dark)}
+.sidebar-cats a{display:block;text-decoration:none;color:var(--brown);font-weight:600;
+  padding:8px 12px;border-radius:8px;font-size:15px}
+.sidebar-cats a:hover{background:var(--ivory)}
+
+/* উপ-ক্যাটাগরি চিপ (প্রধান চিপের নিচে, একটু ছোট) */
+.subfilters button{font-size:13.5px;padding:6px 13px;border-color:var(--gold-dark);
+  background:var(--ivory)}
+.subfilters button.active{background:var(--gold-dark);color:#fff;border-color:var(--gold-dark)}
+
+/* নিচের মোবাইল মেনু — ৫টি: হোম, আজকের ইতিহাস, ক্যালেন্ডার, ক্যাটাগরি, পরিচয় */
+.bottom-nav{display:none}
+@media(max-width:900px){
+  body{padding-bottom:66px}
+  .bottom-nav{display:grid;grid-template-columns:repeat(5,1fr);
+    position:fixed;left:0;right:0;bottom:0;z-index:35;
+    background:#fff;border-top:2px solid var(--gold);
+    box-shadow:0 -3px 14px rgba(43,29,8,.14)}
+  .bottom-nav a,.bottom-nav button{
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;
+    padding:8px 2px 7px;font-size:12px;font-weight:600;line-height:1.25;
+    color:var(--muted);text-decoration:none;background:none;border:0;
+    font-family:inherit;cursor:pointer;text-align:center}
+  .bottom-nav span{font-size:18px;line-height:1;color:var(--brown)}
+  .bottom-nav a.active{color:var(--gold-dark)}
+  .bottom-nav a.active span{color:var(--gold-dark)}
+}
+
+/* ---------- টপবারে কাসরুল আশিকের ছবি (ফিকে, গাঢ় বাদামি আস্তরণের নিচে) ----------
+   ছবি: Ekhlas Sami, CC BY-SA 4.0, Wikimedia Commons — কৃতিত্ব ফুটারে।
+   পড়ার জায়গায় ছবির ব্যাকগ্রাউন্ড নয়, পরিষ্কার আইভরি/সাদাই থাকে। */
+.topbar{
+  background-color:var(--brown);
+  background-image:
+    linear-gradient(rgba(43,29,8,.88),rgba(43,29,8,.82)),
+    url("images/qasr-al-ashiq.svg");
+  background-size:cover;
+  background-position:center 38%;
+}
+.brand-name,.top-tabs a{text-shadow:0 1px 3px rgba(0,0,0,.55)}
+
+/* কার্ডের ছবি ও MIH ব্যাজ প্লেসহোল্ডার */
+.card-img{display:block;margin:-16px -16px 12px;border-radius:12px 12px 0 0;overflow:hidden}
+.card-img img{display:block;width:100%;height:170px;object-fit:cover}
+.card-img.placeholder{display:flex;align-items:center;justify-content:center;height:120px;
+  background:var(--ivory);text-decoration:none}
+.card-img.placeholder span{background:var(--gold);color:var(--brown);font-weight:800;
+  letter-spacing:3px;border-radius:10px;padding:8px 20px;font-size:20px}
+
+/* আরো দেখুন বোতাম ও উপ-ক্যাটাগরি ভাঁজ */
+.more-row{text-align:center;margin:14px 0 0}
+.more-btn,.subfilters .sub-toggle{border:1px solid var(--gold-dark);background:#fff;
+  color:var(--gold-dark);border-radius:999px;padding:8px 20px;font-family:inherit;
+  font-size:15px;font-weight:700;cursor:pointer}
+.more-btn:hover,.subfilters .sub-toggle:hover{background:var(--gold);color:var(--brown)}
+.subfilters .sub-toggle{background:#fff;border-style:dashed}
+
+/* ফুটারে সোশ্যাল লিংক ও ছবির কৃতিত্ব */
+.footer-social{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin:10px 0}
+.footer-social a{color:#fff;text-decoration:none;font-weight:700}
+.footer-social a:hover{text-decoration:underline}
+.photo-credit{font-size:13px;color:#cbbd97;margin:6px 0}
+.photo-credit a{color:#e8d9ae}
+/* লেখার ভেতরের অভ্যন্তরীণ লিংক: উইকিপিডিয়ার নীল নয়, MIH সোনালি-বাদামি */
+.article-body a, .sources a{color:var(--gold-dark);font-weight:600;text-decoration:underline dotted var(--gold) 1.5px;text-underline-offset:3px}
+.article-body a:hover, .sources a:hover{color:var(--brown);text-decoration-style:solid}
+/* রমজান ক্যালেন্ডার অংশ (ক্যালেন্ডার পেজ) */
+.ramadan-box{border-top:4px solid var(--gold);background:var(--ivory);border-radius:12px;padding:18px;margin-top:28px}
+.ramadan-box h2{font-family:'Noto Serif Bengali',Georgia,serif;color:var(--brown);margin:0 0 12px;font-size:24px}
+.ramadan-box img{display:block;width:100%;max-width:720px;height:auto;margin:0 auto;border:1px solid var(--line);border-radius:8px}
+.ramadan-box .note{margin-top:12px}
+/* হোম পেজে রমজান ক্যালেন্ডারের ছোট কার্ড */
+.ramadan-card{display:block;border:1px solid var(--line);border-top:4px solid var(--gold);background:var(--ivory);border-radius:12px;padding:16px 18px;margin-top:28px;text-decoration:none;color:var(--brown)}
+.ramadan-card strong{display:block;font-family:'Noto Serif Bengali',Georgia,serif;font-size:20px;margin-bottom:4px}
+.ramadan-card span{color:var(--muted);font-size:15px}
+.ramadan-card .go{display:block;margin-top:8px;color:var(--gold-dark);font-weight:700}
+
+/* হোম পেজে এক লাইনে লাইভ (অ্যানিমেটেড) নাম: সোনালি ঝিলিক, ধীর ও মার্জিত */
+.live-name{font-family:Georgia,'Noto Serif Bengali',serif;font-weight:700;letter-spacing:.5px;
+  font-size:clamp(15px,4.6vw,34px);line-height:1.2;margin:0;white-space:nowrap;color:var(--gold-dark)}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){
+  .live-name{background:linear-gradient(100deg,#4a3005 20%,#8a6d1f 38%,#ffd968 50%,#8a6d1f 62%,#4a3005 80%);
+    background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;
+    animation:mih-shine 3.5s ease-in-out infinite}
+}
+@keyframes mih-shine{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+.masthead-tagline{color:var(--muted);margin:4px 0 0;font-size:16px;font-weight:600}
+@media (prefers-reduced-motion:reduce){.live-name{animation:none}}
+
+/* হোম পেজের আতশবাজি: সবার উপরে ভাসমান স্তর, কিন্তু ক্লিক/স্ক্রল আটকায় না */
+#fireworksCanvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:70}
+.live-name{cursor:pointer}
+
+/* চলমান নোটিশ বার: ডান থেকে বামে ধীরে চলে, ছুঁলে/হোভারে থামে */
+.notice-bar{background:var(--brown);border-bottom:2px solid var(--gold);overflow:hidden}
+.notice-track{display:flex;width:max-content;animation:notice-scroll 32s linear infinite}
+.notice-text{white-space:nowrap;color:#e8d9ae;font-weight:600;font-size:15px;padding:8px 56px 8px 0}
+.notice-bar:hover .notice-track,.notice-bar:active .notice-track,
+.notice-bar:focus-within .notice-track{animation-play-state:paused}
+@keyframes notice-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* হোম পেজের ছবির স্লাইডশো: fade হয়ে ছবি বদলায় */
+.slideshow{position:relative;height:clamp(220px,42vw,420px);margin:18px 0 6px;
+  border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--ivory)}
+.slide{position:absolute;inset:0;margin:0;opacity:0;transition:opacity .8s ease;pointer-events:none}
+.slide.active{opacity:1;z-index:1;pointer-events:auto}
+.slide img{width:100%;height:100%;object-fit:cover;display:block}
+.slide img.contain{object-fit:contain}
+.slide figcaption{position:absolute;left:12px;bottom:12px;background:rgba(43,29,8,.78);color:#f3e9cf;
+  font-size:14px;font-weight:600;padding:4px 12px;border-radius:999px;max-width:calc(100% - 110px)}
+.slide-dots{position:absolute;right:14px;bottom:16px;z-index:2;display:flex;gap:8px}
+.slide-dots button{width:10px;height:10px;border-radius:999px;border:1px solid var(--gold-dark);
+  background:rgba(255,255,255,.75);padding:0;cursor:pointer;transition:width .3s ease,background .3s ease}
+.slide-dots button.active{width:26px;background:var(--gold)}
+
+@media (prefers-reduced-motion:reduce){
+  .notice-track{animation:none}
+  .notice-bar{overflow-x:auto}
+  .slide{transition:none}
+}
+
+/* আর্টিকেলের উপরের অংশ: ছবি হালকা ফেড ব্যাকগ্রাউন্ডে (আইভরি আস্তরণ ~৯২%),
+   মূল লেখা পরিষ্কার সাদা/আইভরি—পড়ায় কোনো সমস্যা নয় */
+.article-hero{background:var(--ivory);background-size:cover;background-position:center;
+  border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:12px;
+  padding:22px 20px 8px;margin-bottom:22px}
+.article-hero .article-dates{margin-bottom:10px}
+.article-hero .article-summary{margin-top:0}

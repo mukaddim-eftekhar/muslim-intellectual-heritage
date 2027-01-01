@@ -1,0 +1,7 @@
+# Muslim Intellectual Heritage
+# নোট: ডোমেইন placeholder হিসেবে https://mukaddim-eftekhar.github.io/muslim-intellectual-heritage ব্যবহার করা হয়েছে।
+# ডোমেইন কিনলে এটাই থাকবে; না কিনলে github.io ঠিকানা (https://mukaddim-eftekhar.github.io/muslim-intellectual-heritage) দিয়ে বদলাতে হবে।
+User-agent: *
+Allow: /
+
+Sitemap: https://mukaddim-eftekhar.github.io/muslim-intellectual-heritage/sitemap.xml
