@@ -21,7 +21,7 @@ a{color:inherit}
 .menu-btn{background:none;border:0;cursor:pointer;padding:6px;display:flex;flex-direction:column;gap:5px}
 .menu-btn span{display:block;width:24px;height:3px;background:#fff;border-radius:2px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;min-width:0}
-.brand-name{font-family:Georgia,serif;font-weight:700;letter-spacing:.5px;white-space:nowrap;
+.brand-name{font-family:Georgia,serif;font-weight:700;letter-spacing:0;white-space:nowrap;
   overflow:hidden;text-overflow:ellipsis}
 .logo-badge{background:var(--gold);color:var(--brown);font-weight:800;letter-spacing:2px;
   border-radius:8px;padding:4px 12px;flex:none}
@@ -278,8 +278,8 @@ footer{background:var(--brown);color:#e8d9ae;text-align:center;padding:24px 16px
 .ramadan-card .go{display:block;margin-top:8px;color:var(--gold-dark);font-weight:700}
 
 /* হোম পেজে এক লাইনে লাইভ (অ্যানিমেটেড) নাম: সোনালি ঝিলিক, ধীর ও মার্জিত */
-.live-name{font-family:Georgia,'Noto Serif Bengali',serif;font-weight:700;letter-spacing:.5px;
-  font-size:clamp(13px,3.55vw,30px);line-height:1.2;margin:0;white-space:nowrap;color:var(--gold-dark)}
+.live-name{font-family:Georgia,'Noto Serif Bengali',serif;font-weight:700;letter-spacing:0;
+  font-size:clamp(12px,3.05vw,28px);line-height:1.2;margin:0;white-space:nowrap;color:var(--gold-dark)}
 @supports ((-webkit-background-clip:text) or (background-clip:text)){
   .live-name{background:linear-gradient(100deg,#4a3005 20%,#8a6d1f 38%,#ffd968 50%,#8a6d1f 62%,#4a3005 80%);
     background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;
