@@ -210,7 +210,7 @@ footer{background:var(--brown);color:#e8d9ae;text-align:center;padding:24px 16px
   background:var(--ivory)}
 .subfilters button.active{background:var(--gold-dark);color:#fff;border-color:var(--gold-dark)}
 
-/* নিচের মোবাইল মেনু — ৫টি: হোম, আজকের ইতিহাস, ক্যালেন্ডার, ক্যাটাগরি, পরিচয় */
+/* নিচের মোবাইল মেনু — 5টি: হোম, আজকের ইতিহাস, ক্যালেন্ডার, ক্যাটাগরি, পরিচয় */
 .bottom-nav{display:none}
 @media(max-width:900px){
   body{padding-bottom:66px}
@@ -321,7 +321,7 @@ footer{background:var(--brown);color:#e8d9ae;text-align:center;padding:24px 16px
   .slide{transition:none}
 }
 
-/* আর্টিকেলের উপরের অংশ: ছবি হালকা ফেড ব্যাকগ্রাউন্ডে (আইভরি আস্তরণ ~৯২%),
+/* আর্টিকেলের উপরের অংশ: ছবি হালকা ফেড ব্যাকগ্রাউন্ডে (আইভরি আস্তরণ ~92%),
    মূল লেখা পরিষ্কার সাদা/আইভরি—পড়ায় কোনো সমস্যা নয় */
 .article-hero{background:var(--ivory);background-size:cover;background-position:center;
   border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:12px;

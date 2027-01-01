@@ -7,7 +7,7 @@ const DATA = (typeof MIH_DATA !== "undefined" && Array.isArray(MIH_DATA)) ? MIH_
 
 const HIJRI_MONTHS = ["মুহররম","সফর","রবিউল আউয়াল","রবিউস সানি","জমাদিউল আউয়াল","জমাদিউস সানি",
   "রজব","শাবান","রমজান","শাওয়াল","জিলকদ","জিলহজ"];
-const bnNum = (n) => String(n).replace(/\d/g, (d) => "০১২৩৪৫৬৭৮৯"[d]);
+const bnNum = (n) => String(n).replace(/\d/g, (d) => "0123456789"[d]);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) =>
   ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
@@ -36,7 +36,7 @@ function hijriToGregorian(year, month, day) {
   const base = new Date();
   base.setHours(12, 0, 0, 0);
   const target = hijriOrdinal(year, month, day);
-  let lo = -45000, hi = 45000; // আজ থেকে ±প্রায় ১২৩ বছর
+  let lo = -45000, hi = 45000; // আজ থেকে ±প্রায় 123 বছর
   while (lo < hi) {
     const mid = Math.floor((lo + hi) / 2);
     const h = hijriParts(new Date(base.getTime() + mid * 86400000));
@@ -147,7 +147,7 @@ function wireFilters(el, key, setValue, initial) {
 wireFilters($("#filters"), "cat", (v) => { homeCat = v; }, homeCat);
 wireFilters($("#subfilters"), "sub", (v) => { homeSub = v; }, homeSub);
 
-// উপ-ক্যাটাগরি ভাঁজ করা: প্রথমে ৪টি, "আরো দেখুন" চাপলে বাকি ৮টি
+// উপ-ক্যাটাগরি ভাঁজ করা: প্রথমে 4টি, "আরো দেখুন" চাপলে বাকি 8টি
 const subToggle = $("#subToggle");
 if (subToggle) {
   const extraSubs = document.querySelectorAll("#subfilters .extra-sub");
@@ -435,7 +435,7 @@ if (articleBox) {
     const body = Array.isArray(item.body) ? item.body : [];
     const sources = Array.isArray(item.sources) ? item.sources : [];
     // ছবি থাকলে উপরের অংশে (শিরোনাম+সারাংশ) খুব হালকা ফেড ব্যাকগ্রাউন্ড;
-    // আইভরি আস্তরণ ~৯২%, ছবি শুধু আবছা বোঝা যায়। মূল লেখা পরিষ্কার।
+    // আইভরি আস্তরণ ~92%, ছবি শুধু আবছা বোঝা যায়। মূল লেখা পরিষ্কার।
     const heroStyle = item.image
       ? ` style="background-image:linear-gradient(rgba(248,244,233,.92),rgba(248,244,233,.92)),url('${esc(item.image)}')"`
       : "";
@@ -474,10 +474,10 @@ if (articleBox) {
 
 /* ---------- হোম পেজে আতশবাজি (Google Doodle-ধাঁচে) ----------
    বিশেষ দিনে পেজ খুললেই নিজে চলে; অন্য দিনে নামে ক্লিক করলে একবার চলে।
-   ৫-৬টি বিস্ফোরণের পর নিজে বন্ধ হয়ে যায়, লেখা পড়ায় বাধা দেয় না। */
+   5-6টি বিস্ফোরণের পর নিজে বন্ধ হয়ে যায়, লেখা পড়ায় বাধা দেয় না। */
 
 // বিশেষ দিনের তালিকা — দরকার হলে এখানেই দিন যোগ/বাদ দেওয়া যাবে।
-// হিজরি মাসের নম্বর: রমজান ৯, শাওয়াল ১০, জিলহজ ১২।
+// হিজরি মাসের নম্বর: রমজান 9, শাওয়াল 10, জিলহজ 12।
 // মনে রাখতে হবে: চাঁদ দেখা অনুযায়ী বাংলাদেশে তারিখ একদিন এদিক-ওদিক হতে পারে।
 const SPECIAL_HIJRI_DAYS = [
   { month: 9, day: 1 },   // রমজান শুরু
@@ -485,7 +485,7 @@ const SPECIAL_HIJRI_DAYS = [
   { month: 12, day: 10 }, // ঈদুল আজহা
 ];
 const SPECIAL_GREGORIAN_DAYS = [
-  { month: 1, day: 1 }, // ১ জানুয়ারি (ইংরেজি নববর্ষ)
+  { month: 1, day: 1 }, // 1 জানুয়ারি (ইংরেজি নববর্ষ)
 ];
 function isSpecialDay() {
   const hijriHit = SPECIAL_HIJRI_DAYS.some(
@@ -618,7 +618,7 @@ if (slideshow) {
     // গতি কমানোর সেটিং থাকলে প্রথম ছবিই স্থির থাকবে, নিজে বদলাবে না
     if (reduceMotion.matches || slides.length < 2) return;
     stopSlides();
-    slideTimer = setInterval(() => showSlide(current + 1), 4000); // প্রতি ৪ সেকেন্ডে বদল
+    slideTimer = setInterval(() => showSlide(current + 1), 4000); // প্রতি 4 সেকেন্ডে বদল
   }
 
   // ডটে ক্লিক করলে সেই ছবি, তারপর আবার নিজে চলতে থাকে
