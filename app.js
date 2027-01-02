@@ -14,8 +14,10 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) =>
 /* ---------- তারিখের সাহায্যকারী ---------- */
 // যেকোনো ইংরেজি তারিখের হিজরি অংশ (উম্মুল কুরা হিসাব)
 function hijriParts(date) {
+  // বাংলাদেশে চাঁদ দেখা সৌদি হিসাবের চেয়ে সাধারণত 1 দিন পিছিয়ে
+  const shifted = new Date(date.getTime() - 86400000);
   const parts = new Intl.DateTimeFormat("en-u-ca-islamic-umalqura",
-    { day: "numeric", month: "numeric", year: "numeric" }).formatToParts(date);
+    { day: "numeric", month: "numeric", year: "numeric" }).formatToParts(shifted);
   const p = {};
   parts.forEach((x) => { p[x.type] = Number(x.value); });
   return { day: p.day, month: p.month, year: p.year };
