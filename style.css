@@ -63,7 +63,7 @@ a{color:inherit}
 .eyebrow{font-size:13px;font-weight:700;color:var(--gold-dark);letter-spacing:1px}
 .intro h2{font-family:'Noto Serif Bengali',Georgia,serif;font-size:clamp(28px,6vw,42px);margin:26px 0 8px}
 .intro p{font-size:18px;color:#333;max-width:720px}
-.section-title{font-family:'Noto Serif Bengali',Georgia,serif;font-size:28px;
+.section-title{font-family:'Noto Sans Bengali',sans-serif;font-weight:700;font-size:28px;
   border-bottom:2px solid var(--gold);padding-bottom:6px;margin-top:36px}
 
 /* সার্চ */
