@@ -590,7 +590,7 @@ const MIH_DATA = [
       "আলহামরা আজও দাঁড়িয়ে আছে, ইউনেস্কো বিশ্ব ঐতিহ্যের তালিকায়। তার দেয়ালের কবিতা আজও সাক্ষ্য দেয়—এখানে একটা সভ্যতা ছিল, যার আলো একদিন পুরো ইউরোপকে ছুঁয়েছিল।",
       "গ্রানাডার পতন আমাদের শেখায়, বাইরের শত্রু যত শক্তিশালীই হোক, ভেতরের বিভেদই একটা জাতিকে সবার আগে ভেঙে ফেলে।"
     ],
-    facebook: "",
+    facebook: "https://www.facebook.com/share/p/1RruHu6DH7/",
     youtube: "https://youtu.be/YXWD8QxjAeA",
     sources: [
       { name: "Encyclopaedia Britannica, Muhammad XII", url: "" },
