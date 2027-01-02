@@ -562,7 +562,6 @@ const MIH_DATA = [
       "amir-khusrau"
     ]
   }
-];
 ,
   {
     id: "fall-of-granada-1492",
@@ -603,3 +602,5 @@ const MIH_DATA = [
     ],
     related: []
   }
+
+];
