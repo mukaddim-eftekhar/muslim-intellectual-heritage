@@ -239,7 +239,7 @@ if (todayEventsEl) {
   todayEventsEl.innerHTML = todays.length
     ? todays.map((i) =>
         `<div><a href="article.html?id=${encodeURIComponent(i.id)}"><strong>${esc(i.title)}</strong></a> — ${esc(i.summary || "")}</div>`).join("")
-    : "আজকের তারিখের যাচাই করা ঘটনা এখনো যোগ করা হয়নি।";
+    : "শীঘ্রই আসছে, ইনশাআল্লাহ।";
 }
 renderCards($("#todayCards"), todays,
   "আজকের তারিখের যাচাই করা লেখা এখনো যোগ করা হয়নি।");
