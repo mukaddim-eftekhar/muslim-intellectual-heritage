@@ -591,7 +591,7 @@ const MIH_DATA = [
       "গ্রানাডার পতন আমাদের শেখায়, বাইরের শত্রু যত শক্তিশালীই হোক, ভেতরের বিভেদই একটা জাতিকে সবার আগে ভেঙে ফেলে।"
     ],
     facebook: "",
-    youtube: "",
+    youtube: "https://youtu.be/YXWD8QxjAeA",
     sources: [
       { name: "Encyclopaedia Britannica, Muhammad XII", url: "" },
       { name: "Encyclopaedia Britannica, Granada", url: "" },
