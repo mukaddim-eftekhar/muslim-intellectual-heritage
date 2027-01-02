@@ -242,7 +242,7 @@ if (todayEventsEl) {
     : "শীঘ্রই আসছে, ইনশাআল্লাহ।";
 }
 renderCards($("#todayCards"), todays,
-  "আজকের তারিখের যাচাই করা লেখা এখনো যোগ করা হয়নি।");
+  "শীঘ্রই আসছে, ইনশাআল্লাহ।");
 
 // দিনে একবার পপআপ (শুধু মিল থাকলে)
 const popup = $("#popup");
@@ -368,7 +368,7 @@ if (calGrid) {
     section.hidden = false;
     $("#calDayTitle").textContent = title;
     renderCards($("#calDayCards"), items,
-      "এই দিনের যাচাই করা লেখা এখনো যোগ করা হয়নি।");
+      "শীঘ্রই আসছে, ইনশাআল্লাহ।");
     section.scrollIntoView({ behavior: "smooth", block: "start" });
   });
 
